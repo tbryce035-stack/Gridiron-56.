@@ -1,6 +1,6 @@
 // Gridiron '56 offline helper: network first (so updates arrive), cached copy when offline.
 // Bump CACHE when you upload a new version if you want old copies cleared right away.
-const CACHE = "gridiron56-v10.17";
+const CACHE = "gridiron56-v10.18";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./favicon.png", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 const FONTS = ["https://fonts.googleapis.com", "https://fonts.gstatic.com"];
 self.addEventListener("install", (e) => {

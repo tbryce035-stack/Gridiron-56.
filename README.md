@@ -10,4 +10,4 @@ Arcade football with a full franchise mode, in one HTML file. Runs in any modern
 - [Player's Manual](manuals/Players_Manual.pdf): controls, gameplay and franchise mode
 - [Modder's Manual](manuals/Modders_Manual.pdf): code map and tuning guide
 
-Version 10.16 by Logan Traylor.
+Version 10.18 by Logan Traylor.
