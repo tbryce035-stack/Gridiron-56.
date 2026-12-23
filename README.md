@@ -10,4 +10,9 @@ Arcade football with a full franchise mode, in one HTML file. Runs in any modern
 - [Player's Manual](manuals/Players_Manual.pdf): controls, gameplay and franchise mode
 - [Modder's Manual](manuals/Modders_Manual.pdf): code map and tuning guide
 
-Version 10.18 by Logan Traylor.
+## Windows app
+The `desktop` folder wraps the game as one .exe. On a computer with Node.js: `cd desktop`, `npm install`, `npm run exe`. The file lands in `desktop/out/exe`.
+
+The manuals were written for v10.16. See [CHANGELOG.md](CHANGELOG.md) for what changed since.
+
+Version 12.0 by Logan Traylor.
