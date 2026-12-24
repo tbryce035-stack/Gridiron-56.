@@ -1,3 +1,10 @@
+# Gridiron '56 v12.2
+
+- Realistic field: worn grass, thin paint, stand shadow, patchy snow, mud in the rain, a 1956 crowd.
+- Players have human proportions and more poses.
+- All 49 team logos redone with bold outlines and shading.
+- Controls screen: **Field and player art** switches between Realistic and Classic (the original art).
+
 # Gridiron '56 v12.1
 
 - The field, players and ball are back to the original art.
