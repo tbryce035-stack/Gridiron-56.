@@ -15,4 +15,4 @@ The `desktop` folder wraps the game as one .exe. On a computer with Node.js: `cd
 
 The manuals were written for v10.16. See [CHANGELOG.md](CHANGELOG.md) for what changed since.
 
-Version 12.0 by Logan Traylor.
+Version 12.1 by Logan Traylor.

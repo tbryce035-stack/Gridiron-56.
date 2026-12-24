@@ -1,7 +1,7 @@
 {
   "name": "gridiron56",
   "productName": "Gridiron 56",
-  "version": "12.0.0",
+  "version": "12.1.0",
   "description": "Gridiron '56 - arcade football with a full franchise mode",
   "author": "Logan Traylor",
   "main": "main.js",
